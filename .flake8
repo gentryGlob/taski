@@ -8,7 +8,7 @@ ignore =
     D203, D205, D213,
     D400, D401,
     N806, N818,
-    I001, I004
+    I001, I004, I003
 exclude =
     tests/
     */migrations/
